@@ -1,4 +1,4 @@
-<!-- Created with Jaspersoft Studio version 7.0.0.final using JasperReports Library version 7.0.0-b478feaa9aab4375eba71de77b4ca138ad2f62aa  -->
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
 <jasperReport name="mc" language="java" columnCount="1" pageWidth="595" pageHeight="842" orientation="Landscape" columnWidth="595" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="481c2975-30df-451a-9c70-c6e8771ff160" ignorePagination="true">
 	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
 	<property name="com.jaspersoft.studio.unit." value="pixel"/>
@@ -107,7 +107,7 @@
 				<text><![CDATA[Specialized in developing tools for business process optimization and PDF template generation, with a strong track record in greenfield projects. My background also includes successful roles as a project manager and business analyst, enhancing my ability to deliver impactful software solutions. Always eager to embrace new technologies and tackle fresh challenges in the ever-evolving world of software development. ]]></text>
 			</element>
 			<element kind="image" uuid="08abdab4-4198-438f-91cf-19c688f76cd4" x="38" y="257" width="25" height="25">
-				<expression><![CDATA["https://resume.matijacvetan.com/smartphone.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/smartphone.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 			</element>
@@ -131,18 +131,18 @@
 				<pen lineWidth="2.0"/>
 			</element>
 			<element kind="image" uuid="3b259a2e-fa9a-4b1d-9498-95c5708eeb77" x="38" y="285" width="25" height="25">
-				<expression><![CDATA["https://resume.matijacvetan.com/mail.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/mail.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			</element>
 			<element kind="image" uuid="b0172287-2e18-4a36-9d50-71224aaad555" x="38" y="315" width="25" height="25" linkType="None" linkTarget="Self">
-				<expression><![CDATA["https://resume.matijacvetan.com/click.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/click.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
 			</element>
 			<element kind="image" uuid="44340573-3090-4c18-a727-963abf89b3da" x="38" y="347" width="25" height="25">
-				<expression><![CDATA["https://resume.matijacvetan.com/location.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/location.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
@@ -309,12 +309,12 @@
 				<pen lineWidth="2.0"/>
 			</element>
 			<element kind="image" uuid="149b5765-d719-46f7-8057-46d335b0a624" x="32" y="26" width="190" height="190" linkType="None" linkTarget="Self">
-				<expression><![CDATA["https://resume.matijacvetan.com/headshotMC.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/headshotMC.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 			</element>
 			<element kind="image" uuid="b4bd0c8b-3be0-4b4b-8e4c-20199f5e8dfb" x="35" y="373" width="33" height="33">
-				<expression><![CDATA["https://resume.matijacvetan.com/githubIcon.png"]]></expression>
+				<expression><![CDATA["https://r2worker.matija-cvetan28.workers.dev/githubIcon.png"]]></expression>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
