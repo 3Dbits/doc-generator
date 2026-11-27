@@ -22,7 +22,20 @@ class ResumeDocumentationServiceImpl : ResumeDocumentationService {
      */
     override fun generateResumeDocument(language: String): ResponseEntity<ByteArray> {
         logger.info { "Generating resume document for language: $language" }
-        val documentBase64 = resumeDocumentGeneration()
+        val documentBase64 = resumeDocumentGeneration(RESUME_TEMPLATE)
+
+        return convertDocumentToPdfResponse(documentBase64)
+    }
+
+    /**
+     * This class provides the implementation for generating version 2 of resume documents.
+     *
+     * @param language The language of the resume document.
+     * @return A ResponseEntity containing the generated resume document as a byte array.
+     */
+    override fun generateResumeDocumentV2(language: String): ResponseEntity<ByteArray> {
+        logger.info { "Generating version 2 of resume document for language: $language" }
+        val documentBase64 = resumeDocumentGeneration(RESUME_V2_TEMPLATE)
 
         return convertDocumentToPdfResponse(documentBase64)
     }
@@ -30,13 +43,14 @@ class ResumeDocumentationServiceImpl : ResumeDocumentationService {
     /**
      * Generates the resume document as a Base64 encoded string.
      *
+     * @param template The classpath location of the Jasper template.
      * @return the Base64 encoded string of the generated PDF document.
      * @throws IllegalStateException if the template path is not found.
      */
-    private fun resumeDocumentGeneration(): String {
+    private fun resumeDocumentGeneration(template: String): String {
         val templateStream =
-            this::class.java.getResourceAsStream("/templates/mc.jasper")
-                ?: throw IllegalStateException("Template not found")
+            this::class.java.getResourceAsStream(template)
+                ?: throw IllegalStateException("Template not found: $template")
 
         val formattedDateTime = formattedDateTimeNow()
         val params =
@@ -53,5 +67,10 @@ class ResumeDocumentationServiceImpl : ResumeDocumentationService {
         val currentDateTime = ZonedDateTime.now(zoneId)
         val formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm")
         return currentDateTime.format(formatter)
+    }
+
+    companion object {
+        private const val RESUME_TEMPLATE = "/templates/mc.jasper"
+        private const val RESUME_V2_TEMPLATE = "/templates/mc_v2.jasper"
     }
 }
